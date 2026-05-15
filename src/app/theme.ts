@@ -175,5 +175,54 @@ export const figmaTheme = createTheme({
         },
       },
     },
+    MuiSwitch: {
+      defaultProps: { disableRipple: true },
+      styleOverrides: {
+        root: {
+          width: 34,
+          height: 22,
+          padding: 0,
+          display: 'flex',
+          alignItems: 'center',
+        },
+        switchBase: {
+          padding: 0,
+          margin: 4,
+          transitionDuration: '300ms',
+          '&.Mui-checked': {
+            transform: 'translateX(12px)',
+            color: '#222',
+            '& + .MuiSwitch-track': {
+              backgroundColor: '#ffffff',
+              border: '2px solid #222',
+              opacity: 1,
+            },
+            '& .MuiSwitch-thumb': {
+              backgroundColor: '#222',
+              border: '2px solid #222',
+            },
+          },
+          '&.Mui-focusVisible + .MuiSwitch-track': {
+            boxShadow: '0 0 0 1px #4285f4',
+          },
+          '&:hover': { backgroundColor: 'transparent' },
+        },
+        thumb: {
+          boxSizing: 'border-box',
+          width: 14,
+          height: 14,
+          backgroundColor: '#ffffff',
+          border: '2px solid #222',
+          boxShadow: 'none',
+        },
+        track: {
+          borderRadius: 100,
+          backgroundColor: '#ffffff',
+          border: '2px solid #222',
+          opacity: 1,
+          boxSizing: 'border-box',
+        },
+      },
+    },
   },
 });
